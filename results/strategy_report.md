@@ -24,13 +24,15 @@ The control column is the interesting one. Flagged shocks take longer to half-re
 
 A buyer hedging a commodity-specific disruption and a buyer carrying dollar risk have different problems, and a commodity instrument only addresses the first. The split is read from `factor_adjusted_report.md`.
 
-| Commodity | Days assessed | Macro-driven | Share | Median window R² |
-|---|---|---|---|---|
-| Coffee (Arabica) | 225 | 55 | 24.4% | 0.07 |
-| Crude Oil (WTI) | 330 | 226 | 68.5% | 0.76 |
-| Wheat (Chicago SRW) | 394 | 112 | 28.4% | 0.12 |
-| Gold (COMEX) | 397 | 167 | 42.1% | 0.30 |
-| Silver (COMEX) | 429 | 140 | 32.6% | 0.29 |
+| Commodity | Days assessed | Macro-driven | Share | Median window R² | Translation: mostly the dollar |
+|---|---|---|---|---|---|
+| Coffee (Arabica) | 225 | 55 | 24.4% | 0.07 | 6 of 276 (2.2%) |
+| Crude Oil (WTI) | 330 | 226 | 68.5% | 0.76 | 16 of 416 (3.8%) |
+| Wheat (Chicago SRW) | 394 | 112 | 28.4% | 0.12 | 12 of 514 (2.3%) |
+| Gold (COMEX) | 397 | 167 | 42.1% | 0.30 | 44 of 488 (9.0%) |
+| Silver (COMEX) | 429 | 140 | 32.6% | 0.29 | 15 of 513 (2.9%) |
+
+**The last two columns disagree, and the disagreement is the finding.** The regression asks whether a day's move is consistent with this commodity's usual relationship to the dollar. Translation asks the blunter question: did a buyer paying in euro, yen, yuan or rupees see the same move? A day can be ordinary for the dollar's behaviour and still be a real commodity move, which is why the share called "macro-driven" is consistently larger than the share that actually fails translation. Neither column is the right answer on its own; the anomaly card prints both and gives no overall verdict, for this reason.
 
 **Two cautions carried over from that report, not restated as results.** Crude oil's share is inflated because the broad-complex factor is heavily weighted to energy, so crude is partly regressed on itself. And where the window R² is low the residual is most of the move whatever happened, so "commodity-specific" comes close to restating that the day was flagged.
 

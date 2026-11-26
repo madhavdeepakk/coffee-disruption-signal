@@ -500,6 +500,58 @@
       }
     }
   ],
+  "numeraire": [
+    {
+      "commodity": "coffee",
+      "available": true,
+      "judged": 276,
+      "specific": 255,
+      "mixed": 15,
+      "numeraire": 6,
+      "no_data": 3,
+      "numeraire_share": 0.021739130434782608
+    },
+    {
+      "commodity": "crude_oil",
+      "available": true,
+      "judged": 416,
+      "specific": 376,
+      "mixed": 24,
+      "numeraire": 16,
+      "no_data": 2,
+      "numeraire_share": 0.038461538461538464
+    },
+    {
+      "commodity": "wheat",
+      "available": true,
+      "judged": 514,
+      "specific": 460,
+      "mixed": 42,
+      "numeraire": 12,
+      "no_data": 5,
+      "numeraire_share": 0.023346303501945526
+    },
+    {
+      "commodity": "gold",
+      "available": true,
+      "judged": 488,
+      "specific": 377,
+      "mixed": 67,
+      "numeraire": 44,
+      "no_data": 3,
+      "numeraire_share": 0.09016393442622951
+    },
+    {
+      "commodity": "silver",
+      "available": true,
+      "judged": 513,
+      "specific": 463,
+      "mixed": 35,
+      "numeraire": 15,
+      "no_data": 2,
+      "numeraire_share": 0.029239766081871343
+    }
+  ],
   "pass_through": {
     "available": true,
     "alpha": 0.05,

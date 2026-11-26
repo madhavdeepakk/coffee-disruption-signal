@@ -294,6 +294,29 @@ def _compute_summary(results: list) -> dict:
                 "accuracy": round(100 * correct / total, 1) if total > 0 else 0,
             }
 
+            # The same accuracy over the dates where a DIRECTION was actually
+            # called. A "balanced" lean is scored correct only when the realised
+            # move lands inside +/-0.5%, which a five-day coffee return almost
+            # never does, so every abstention is counted as a wrong prediction
+            # and the headline reads far worse than the signal is. Reporting the
+            # directional calls separately, with the abstention rate beside
+            # them, is the standard way to score a model that may decline.
+            lean_key = (f"analog_lean_{horizon}" if model == "analog"
+                        else "momentum_lean" if model == "momentum" else "random_lean")
+            called = [r for r in results
+                      if r.get(lean_key) not in (None, "balanced")
+                      and r[key].get("correct") is not None]
+            n_called = len(called)
+            k_called = sum(1 for r in called if r[key]["correct"])
+            summary[f"{model}_{horizon}_directional"] = {
+                "correct": k_called,
+                "total": n_called,
+                "accuracy": round(100 * k_called / n_called, 1) if n_called else None,
+                "abstained": total - n_called,
+                "abstention_rate": (round(100 * (total - n_called) / total, 1)
+                                    if total else None),
+            }
+
     # Analog lean distribution
     lean_5d = {}
     lean_20d = {}
@@ -343,6 +366,38 @@ def _generate_report(summary: dict, n_dates: int, start: str, end: str,
         a20 = summary[f"{model}_20d"]
         lines.append(f"| {label} | {a5['accuracy']}% ({a5['correct']}/{a5['total']}) "
                      f"| {a20['accuracy']}% ({a20['correct']}/{a20['total']}) |")
+
+    lines.extend([
+        "",
+        "**That table counts an abstention as a wrong answer.** A `balanced` lean "
+        "is scored correct only when the realised move lands inside +/-0.5%, which "
+        "a five-day coffee return almost never does. The figures below score only "
+        "the dates where a direction was actually called, with the abstention rate "
+        "beside them, which is how a model that may decline should be read.",
+        "",
+        "## Direction accuracy on the calls actually made",
+        "",
+        "| Model | 5-day | abstained | 20-day | abstained |",
+        "|-------|-------|-----------|--------|-----------|",
+    ])
+    for model, label in [("analog", "Analog Scenarios"),
+                          ("momentum", "Momentum (5d trailing)"),
+                          ("random", "Random (50/50)")]:
+        d5 = summary.get(f"{model}_5d_directional", {})
+        d20 = summary.get(f"{model}_20d_directional", {})
+        f = lambda d: ("-" if not d or d.get("accuracy") is None
+                       else f"{d['accuracy']}% ({d['correct']}/{d['total']})")
+        g = lambda d: ("-" if not d else f"{d.get('abstained', 0)}")
+        lines.append(f"| {label} | {f(d5)} | {g(d5)} | {f(d20)} | {g(d20)} |")
+
+    lines.extend([
+        "",
+        "Neither reading changes the project's conclusion: short-horizon direction "
+        "is not predictable here, and the directional calls sit close to a coin "
+        "toss. What changes is the honest statement of it. The headline figure is "
+        "depressed by the scoring of abstentions, not by an inverted signal - "
+        "inverting the calls does not rescue it either.",
+    ])
 
     lines.extend([
         "",

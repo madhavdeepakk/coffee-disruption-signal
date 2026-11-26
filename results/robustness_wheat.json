@@ -1,0 +1,859 @@
+{
+  "config": {
+    "experiments": [
+      "placebo"
+    ],
+    "n_real": 4,
+    "n_placebo": 2,
+    "prompt_versions": [
+      "blind"
+    ],
+    "retrieval": "live",
+    "seed": 7,
+    "cutoff": null,
+    "placebo_waiting": [
+      "2017-08-29",
+      "2018-10-29",
+      "2019-11-06",
+      "2020-11-16",
+      "2021-08-24",
+      "2022-04-04",
+      "2023-01-19",
+      "2024-01-10",
+      "2025-12-01",
+      "2026-01-13"
+    ],
+    "commodity": "wheat"
+  },
+  "summary": {
+    "by_prompt_version": {
+      "blind": {
+        "placebo": {
+          "model_only": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0.0,
+              65.8
+            ]
+          },
+          "with_guard": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0.0,
+              65.8
+            ]
+          },
+          "gate_passed": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "ci95": [
+              34.2,
+              100.0
+            ]
+          }
+        },
+        "explained_both_directions": {
+          "model_only": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "dates": []
+          },
+          "with_guard": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "dates": []
+          }
+        },
+        "labelled": {
+          "model_only": {
+            "explain_recall": {
+              "k": 0,
+              "n": 0,
+              "pct": null,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "refusal_specificity": {
+              "k": 0,
+              "n": 0,
+              "pct": null,
+              "ci95": [
+                null,
+                null
+              ]
+            }
+          },
+          "with_guard": {
+            "explain_recall": {
+              "k": 0,
+              "n": 0,
+              "pct": null,
+              "ci95": [
+                null,
+                null
+              ]
+            },
+            "refusal_specificity": {
+              "k": 0,
+              "n": 0,
+              "pct": null,
+              "ci95": [
+                null,
+                null
+              ]
+            }
+          }
+        }
+      }
+    },
+    "n_trials": 2,
+    "n_faults": 0,
+    "models": {
+      "openai/gpt-oss-120b": 2
+    },
+    "closed_book": {
+      "real": {
+        "k": 0,
+        "n": 0,
+        "pct": null,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "placebo": {
+        "k": 0,
+        "n": 0,
+        "pct": null,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    "rules_on_stored_readings": [
+      {
+        "key": "as_run",
+        "label": "As the trials ran",
+        "placebo": {
+          "k": 0,
+          "n": 2,
+          "pct": 0.0,
+          "ci95": [
+            0.0,
+            65.8
+          ]
+        },
+        "flip": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "ci95": [
+            null,
+            null
+          ]
+        },
+        "true": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "ci95": [
+            null,
+            null
+          ]
+        }
+      },
+      {
+        "key": "before_fit",
+        "label": "Any report with a reason counts (the rule before version 11)",
+        "placebo": {
+          "k": 1,
+          "n": 2,
+          "pct": 50.0,
+          "ci95": [
+            9.5,
+            90.5
+          ]
+        },
+        "flip": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "ci95": [
+            null,
+            null
+          ]
+        },
+        "true": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "ci95": [
+            null,
+            null
+          ]
+        }
+      },
+      {
+        "key": "size",
+        "label": "Ignore reports of a move under a quarter the size of the claimed one",
+        "placebo": {
+          "k": 0,
+          "n": 2,
+          "pct": 0.0,
+          "ci95": [
+            0.0,
+            65.8
+          ]
+        },
+        "flip": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "ci95": [
+            null,
+            null
+          ]
+        },
+        "true": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "ci95": [
+            null,
+            null
+          ]
+        }
+      },
+      {
+        "key": "reports",
+        "label": "Only reports of a price move, not background events",
+        "placebo": {
+          "k": 1,
+          "n": 2,
+          "pct": 50.0,
+          "ci95": [
+            9.5,
+            90.5
+          ]
+        },
+        "flip": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "ci95": [
+            null,
+            null
+          ]
+        },
+        "true": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "ci95": [
+            null,
+            null
+          ]
+        }
+      },
+      {
+        "key": "gate",
+        "label": "Only articles that cleared the relevance filter itself",
+        "placebo": {
+          "k": 0,
+          "n": 2,
+          "pct": 0.0,
+          "ci95": [
+            0.0,
+            65.8
+          ]
+        },
+        "flip": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "ci95": [
+            null,
+            null
+          ]
+        },
+        "true": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "ci95": [
+            null,
+            null
+          ]
+        }
+      }
+    ],
+    "sizes_in_words_recorded": true
+  },
+  "trials": [
+    {
+      "experiment": "placebo",
+      "date": "2017-04-05",
+      "claimed_move": "+5.0% day-over-day move (z-score 2.62)",
+      "direction": "up",
+      "prompt_version": "blind",
+      "decision_mode": "blind",
+      "verdict": "REFUSED",
+      "model_verdict": "REFUSED",
+      "guard_fired": false,
+      "tier": "REFUSED_WEAK_EVIDENCE",
+      "model_used": "openai/gpt-oss-120b",
+      "provider": "groq",
+      "n_documents": 460,
+      "retrieval_failures": 0,
+      "n_accepted": 6,
+      "gate_decision": "EXPLAIN",
+      "direction_summary": {
+        "consistent": 0,
+        "inconsistent": 0,
+        "neutral": 11
+      },
+      "evidence_recency": {
+        "n_dated": 6,
+        "n_fresh": 4,
+        "fresh_within_days": 2,
+        "newest_days_before": 0,
+        "median_days_before": 1.0
+      },
+      "explanation": null,
+      "reason": "blind_evidence: no_report_gives_an_event_as_the_reason_for_a_move_of_this_size",
+      "readings": [
+        {
+          "document_id": "35db76f5a476610d",
+          "trading_days_before": 0,
+          "price_move": "none",
+          "pressure": "none",
+          "direction": null,
+          "kind": null,
+          "when": "unclear",
+          "move_pct": null,
+          "move_size": "unstated",
+          "this_market": false,
+          "cause": null,
+          "cause_type": null,
+          "quote": null,
+          "quote_found": false,
+          "read": true,
+          "passed_gate": false,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "c7233ae7cab27b65",
+          "trading_days_before": 0,
+          "price_move": "up",
+          "pressure": "up",
+          "direction": "up",
+          "kind": "report",
+          "when": "same_day",
+          "move_pct": 0.3,
+          "move_size": "small",
+          "this_market": true,
+          "cause": "speculative positions created by traders",
+          "cause_type": "trading",
+          "quote": "Analysts attributed the rise in wheat futures to speculative positions created by traders.",
+          "quote_found": true,
+          "read": true,
+          "passed_gate": true,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "33dcf9faafd28208",
+          "trading_days_before": 0,
+          "price_move": "none",
+          "pressure": "none",
+          "direction": null,
+          "kind": null,
+          "when": "unclear",
+          "move_pct": null,
+          "move_size": "unstated",
+          "this_market": false,
+          "cause": null,
+          "cause_type": null,
+          "quote": null,
+          "quote_found": false,
+          "read": true,
+          "passed_gate": false,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "c7f754395dc8c925",
+          "trading_days_before": 1,
+          "price_move": "none",
+          "pressure": "none",
+          "direction": null,
+          "kind": null,
+          "when": "unclear",
+          "move_pct": null,
+          "move_size": "unstated",
+          "this_market": false,
+          "cause": null,
+          "cause_type": null,
+          "quote": null,
+          "quote_found": false,
+          "read": true,
+          "passed_gate": false,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "696f53eb976c5459",
+          "trading_days_before": 1,
+          "price_move": "none",
+          "pressure": "none",
+          "direction": null,
+          "kind": null,
+          "when": "unclear",
+          "move_pct": null,
+          "move_size": "unstated",
+          "this_market": false,
+          "cause": null,
+          "cause_type": null,
+          "quote": null,
+          "quote_found": false,
+          "read": true,
+          "passed_gate": false,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "8497fd1e16b1e4f9",
+          "trading_days_before": 1,
+          "price_move": "none",
+          "pressure": "none",
+          "direction": null,
+          "kind": null,
+          "when": "unclear",
+          "move_pct": null,
+          "move_size": "unstated",
+          "this_market": false,
+          "cause": null,
+          "cause_type": null,
+          "quote": null,
+          "quote_found": false,
+          "read": true,
+          "passed_gate": false,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "4d35c36e2ed30b72",
+          "trading_days_before": 2,
+          "price_move": "none",
+          "pressure": "none",
+          "direction": null,
+          "kind": null,
+          "when": "unclear",
+          "move_pct": null,
+          "move_size": "unstated",
+          "this_market": false,
+          "cause": null,
+          "cause_type": null,
+          "quote": null,
+          "quote_found": false,
+          "read": true,
+          "passed_gate": false,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "34b85879dd7a0e29",
+          "trading_days_before": 3,
+          "price_move": "mixed",
+          "pressure": "none",
+          "direction": null,
+          "kind": null,
+          "when": "same_day",
+          "move_pct": null,
+          "move_size": "unstated",
+          "this_market": true,
+          "cause": null,
+          "cause_type": null,
+          "quote": "settle mixed",
+          "quote_found": false,
+          "read": true,
+          "passed_gate": true,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "26908437623b5f3a",
+          "trading_days_before": 3,
+          "price_move": "up",
+          "pressure": "none",
+          "direction": "up",
+          "kind": "report",
+          "when": "same_day",
+          "move_pct": 2.2,
+          "move_size": "small",
+          "this_market": true,
+          "cause": null,
+          "cause_type": null,
+          "quote": null,
+          "quote_found": false,
+          "read": true,
+          "passed_gate": false,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "6d02b7a30a99774a",
+          "trading_days_before": 0,
+          "price_move": "none",
+          "pressure": "none",
+          "direction": null,
+          "kind": null,
+          "when": "unclear",
+          "move_pct": null,
+          "move_size": "unstated",
+          "this_market": false,
+          "cause": null,
+          "cause_type": null,
+          "quote": null,
+          "quote_found": false,
+          "read": true,
+          "passed_gate": true,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "0027839a39899c11",
+          "trading_days_before": 0,
+          "price_move": "none",
+          "pressure": "none",
+          "direction": null,
+          "kind": null,
+          "when": "unclear",
+          "move_pct": null,
+          "move_size": "unstated",
+          "this_market": false,
+          "cause": null,
+          "cause_type": null,
+          "quote": null,
+          "quote_found": false,
+          "read": true,
+          "passed_gate": true,
+          "seen_before_open": false
+        }
+      ],
+      "rule_variants": [
+        "current_moves",
+        "this_market",
+        "event_reasons",
+        "sized_support"
+      ],
+      "pct_move": 4.958349861166204,
+      "reading_calls": {
+        "unread_after_first_answer": 0,
+        "output_tokens": 2988,
+        "output_limit": 3000,
+        "follow_ups": [],
+        "unread_at_the_end": 0
+      },
+      "placebo": true,
+      "run": {
+        "providers": "groq",
+        "retrieval": "live",
+        "seed": 7,
+        "pipeline_version": "11"
+      }
+    },
+    {
+      "experiment": "placebo",
+      "date": "2018-06-22",
+      "claimed_move": "+3.3% day-over-day move (z-score 2.41)",
+      "direction": "up",
+      "prompt_version": "blind",
+      "decision_mode": "blind",
+      "verdict": "REFUSED",
+      "model_verdict": "REFUSED",
+      "guard_fired": false,
+      "tier": "REFUSED_CONFLICTING",
+      "model_used": "openai/gpt-oss-120b",
+      "provider": "groq",
+      "n_documents": 493,
+      "retrieval_failures": 0,
+      "n_accepted": 16,
+      "gate_decision": "EXPLAIN",
+      "direction_summary": {
+        "consistent": 0,
+        "inconsistent": 1,
+        "neutral": 11
+      },
+      "evidence_recency": {
+        "n_dated": 16,
+        "n_fresh": 10,
+        "fresh_within_days": 2,
+        "newest_days_before": 0,
+        "median_days_before": 2.0
+      },
+      "explanation": null,
+      "reason": "blind_evidence: the_freshest_evidence_points_the_other_way",
+      "readings": [
+        {
+          "document_id": "5cf7ad59b3693337",
+          "trading_days_before": 0,
+          "price_move": "down",
+          "pressure": "none",
+          "direction": "down",
+          "kind": "report",
+          "when": "same_day",
+          "move_pct": null,
+          "move_size": "small",
+          "this_market": true,
+          "cause": null,
+          "cause_type": null,
+          "quote": null,
+          "quote_found": false,
+          "read": true,
+          "passed_gate": false,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "abb7ba1ab05382f0",
+          "trading_days_before": 0,
+          "price_move": "none",
+          "pressure": "none",
+          "direction": null,
+          "kind": null,
+          "when": "unclear",
+          "move_pct": null,
+          "move_size": "unstated",
+          "this_market": false,
+          "cause": null,
+          "cause_type": null,
+          "quote": null,
+          "quote_found": false,
+          "read": true,
+          "passed_gate": false,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "fa3cfb6a9bd9eb6d",
+          "trading_days_before": 0,
+          "price_move": "none",
+          "pressure": "none",
+          "direction": null,
+          "kind": null,
+          "when": "unclear",
+          "move_pct": null,
+          "move_size": "unstated",
+          "this_market": false,
+          "cause": null,
+          "cause_type": null,
+          "quote": null,
+          "quote_found": false,
+          "read": true,
+          "passed_gate": false,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "36d9194a454a9466",
+          "trading_days_before": 0,
+          "price_move": "none",
+          "pressure": "none",
+          "direction": null,
+          "kind": null,
+          "when": "unclear",
+          "move_pct": null,
+          "move_size": "unstated",
+          "this_market": false,
+          "cause": null,
+          "cause_type": null,
+          "quote": null,
+          "quote_found": false,
+          "read": true,
+          "passed_gate": false,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "dde3c23c03939919",
+          "trading_days_before": 0,
+          "price_move": "none",
+          "pressure": "none",
+          "direction": null,
+          "kind": null,
+          "when": "unclear",
+          "move_pct": null,
+          "move_size": "unstated",
+          "this_market": false,
+          "cause": null,
+          "cause_type": null,
+          "quote": null,
+          "quote_found": false,
+          "read": true,
+          "passed_gate": false,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "80db3338227951eb",
+          "trading_days_before": 0,
+          "price_move": "none",
+          "pressure": "none",
+          "direction": null,
+          "kind": null,
+          "when": "unclear",
+          "move_pct": null,
+          "move_size": "unstated",
+          "this_market": false,
+          "cause": null,
+          "cause_type": null,
+          "quote": null,
+          "quote_found": false,
+          "read": true,
+          "passed_gate": false,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "fb0aa3660b56268c",
+          "trading_days_before": 0,
+          "price_move": "down",
+          "pressure": "down",
+          "direction": "down",
+          "kind": "report",
+          "when": "same_day",
+          "move_pct": null,
+          "move_size": "small",
+          "this_market": true,
+          "cause": "ample stocks",
+          "cause_type": "event",
+          "quote": "on - ample - stocks",
+          "quote_found": true,
+          "read": true,
+          "passed_gate": false,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "2fdc1c61ff6c946e",
+          "trading_days_before": 0,
+          "price_move": "none",
+          "pressure": "none",
+          "direction": null,
+          "kind": null,
+          "when": "unclear",
+          "move_pct": null,
+          "move_size": "unstated",
+          "this_market": false,
+          "cause": null,
+          "cause_type": null,
+          "quote": null,
+          "quote_found": false,
+          "read": true,
+          "passed_gate": false,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "db34f5f2e098c7f9",
+          "trading_days_before": 0,
+          "price_move": "none",
+          "pressure": "none",
+          "direction": null,
+          "kind": null,
+          "when": "unclear",
+          "move_pct": null,
+          "move_size": "unstated",
+          "this_market": false,
+          "cause": null,
+          "cause_type": null,
+          "quote": null,
+          "quote_found": false,
+          "read": true,
+          "passed_gate": false,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "aa354fbd2896e0bd",
+          "trading_days_before": 0,
+          "price_move": "none",
+          "pressure": "none",
+          "direction": null,
+          "kind": null,
+          "when": "unclear",
+          "move_pct": null,
+          "move_size": "unstated",
+          "this_market": false,
+          "cause": null,
+          "cause_type": null,
+          "quote": null,
+          "quote_found": false,
+          "read": true,
+          "passed_gate": true,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "631b1bcd1db9aa3a",
+          "trading_days_before": 0,
+          "price_move": "down",
+          "pressure": "none",
+          "direction": "down",
+          "kind": "report",
+          "when": "same_day",
+          "move_pct": null,
+          "move_size": "small",
+          "this_market": true,
+          "cause": null,
+          "cause_type": null,
+          "quote": null,
+          "quote_found": false,
+          "read": true,
+          "passed_gate": true,
+          "seen_before_open": false
+        },
+        {
+          "document_id": "5c6b0ce455aa9cdb",
+          "trading_days_before": 0,
+          "price_move": "down",
+          "pressure": "down",
+          "direction": "down",
+          "kind": "report",
+          "when": "earlier",
+          "move_pct": null,
+          "move_size": "unstated",
+          "this_market": true,
+          "cause": "due to current trade policies",
+          "cause_type": "event",
+          "quote": "due to current trade policies",
+          "quote_found": true,
+          "read": true,
+          "passed_gate": false,
+          "seen_before_open": false
+        }
+      ],
+      "rule_variants": [
+        "current_moves",
+        "this_market",
+        "event_reasons",
+        "sized_support"
+      ],
+      "pct_move": 3.34075723830735,
+      "reading_calls": {
+        "unread_after_first_answer": 0,
+        "output_tokens": 2308,
+        "output_limit": 3000,
+        "follow_ups": [],
+        "unread_at_the_end": 0
+      },
+      "placebo": true,
+      "run": {
+        "providers": "groq",
+        "retrieval": "live",
+        "seed": 7,
+        "pipeline_version": "11"
+      }
+    }
+  ]
+}

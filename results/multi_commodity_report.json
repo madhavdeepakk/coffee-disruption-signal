@@ -1,4 +1,209 @@
 {
+  "crude_oil": {
+    "display_name": "Crude Oil (WTI)",
+    "documented": [
+      {
+        "date": "2020-03-06",
+        "event": "2020 Saudi-Russia price war",
+        "z_score": -5.058957781630035,
+        "state": "explained",
+        "tier": "EXPLAINED_TENTATIVE",
+        "explanation": "-10.1% day-over-day move (z-score -5.06), on top of -22.7% over the last 10 trading days on 2020-03-06. Reasons given by 4 reports from that day:\n- \"Crude Oil Prices : Crude oil prices plunge over 5 % on Opec reports , coronavirus\" (economictimes.indiatimes.com, 2020-03-06). Reported move: down 5%. Reason: Opec reports , coronavirus. Quote: \"Brent and WTI crude futures tumbled by nearly $3 a barrel, or more than 5%, after the report.\" (source: 1f0933869f0576ab)\n- \"Oil prices plunge over 5 % on OPEC reports , coronavirus\" (thehindu.com, 2020-03-06). Reported move: down 5%. Reason: reports that Russia wants to delay deeper output cuts recommended by its OPEC allies. Quote: \"extended losses to more than 5% on Friday on reports that Russia wants to delay deeper output cuts\" (source: 3fc7f8e83e45897e)\n- \"Oil Prices Plunge over 5 % on OPEC Reports , Coronavirus Outbreak\" (news18.com, 2020-03-06). Reported move: down 5%. Reason: reports that Russia wants to delay deeper output cuts recommended by its OPEC allies. Quote: \"extended losses to more than 5% on Friday on reports that Russia wants to delay deeper output cuts\" (source: 0542c00d2fbfe5ea)\n- \"World oil prices plunge over 7 . 5 %\" (business-standard.com, 2020-03-06). Reported move: down 7.5%. Reason: talks between OPEC and Russia over a possible cut in output ... ended without a deal. Quote: \"talks between OPEC and Russia over a possible cut in output in response to a coronavirus-fulled slump in demand ended without a deal\" (source: 2cca61d5a8859903)",
+        "reason": null,
+        "model": "openai/gpt-oss-120b",
+        "failed_queries": null,
+        "headline": "Explained, but treat as tentative.",
+        "version": "11",
+        "move": -10.065365126354555
+      },
+      {
+        "date": "2020-03-09",
+        "event": "2020 Saudi-Russia price war",
+        "z_score": -10.834108424895431,
+        "state": "explained",
+        "tier": "EXPLAINED_TENTATIVE",
+        "explanation": "-24.6% day-over-day move (z-score -10.83), on top of -39.5% over the last 10 trading days on 2020-03-09. Reasons given by 5 reports from that day:\n- \"Brent oil prices drop to $ 31 . 74\" (news.am, 2020-03-09). Reported move: down 42.6%. Reason: falling demand due to coronavirus. Quote: \"falling demand due to coronavirus\" (source: 4ee1e219f3a837fd)\n- \"\u0426\u0435\u043d\u0430 \u043d\u0435\u0444\u0442\u0438 Brent \u0443\u043f\u0430\u043b\u0430 \u0434\u043e $31 , 74\" (armenpress.am, 2020-03-09). Reported move: down 42.6%. Reason: \u043d\u0430 \u0444\u043e\u043d\u0435 \u043d\u043e\u0432\u043e\u0441\u0442\u0435\u0439 \u043e \u0442\u043e\u043c, \u0447\u0442\u043e \u0443\u0447\u0430\u0441\u0442\u043d\u0438\u043a\u0438 \u041e\u041f\u0415\u041a+. Quote: \"\u043d\u0430 \u0444\u043e\u043d\u0435 \u043d\u043e\u0432\u043e\u0441\u0442\u0435\u0439 \u043e \u0442\u043e\u043c, \u0447\u0442\u043e \u0443\u0447\u0430\u0441\u0442\u043d\u0438\u043a\u0438 \u041e\u041f\u0415\u041a+\" (source: 031ff9bf93ecec43)\n- \"Crude Oil Price Slumps News Oil Drops 31 % As OPEC Deal Collapse Sparks Price War , Global Markets Hit\" (ndtv.com, 2020-03-09). Reported move: down 31%. Reason: OPEC Deal Collapse Sparks Price War. Quote: \"OPEC Deal Collapse Sparks Price War\" (source: e539bfd61d3a8559)\n- \"Oil plunges 25 %, hit by erupting Saudi Arabia - Russia oil price war\" (business-standard.com, 2020-03-09). Reported move: down 25%. Reason: Saudi Arabia and Russia began a price war. Quote: \"Saudi Arabia and Russia began a price war\" (source: 06da8249f0f6b418)\n- \"Crude oil futures plunge nearly 30 pc on weak global cues\" (business-standard.com, 2020-03-09). Reported move: down 30%. Reason: weak global cues. Quote: \"weak global cues\" (source: deb363ed67d7d9a5)",
+        "reason": null,
+        "model": "openai/gpt-oss-120b",
+        "failed_queries": null,
+        "headline": "Explained, but treat as tentative.",
+        "version": "11",
+        "move": -24.588178097574943
+      },
+      {
+        "date": "2020-04-20",
+        "event": "2020 negative WTI price",
+        "z_score": -43.20772472684393,
+        "state": "fault",
+        "tier": "SYSTEM_ERROR",
+        "explanation": null,
+        "reason": "price_not_positive_move_undefined",
+        "model": null,
+        "failed_queries": null,
+        "headline": "The size and direction of this move cannot be computed: the price was not positive at one end of the day.",
+        "version": "11",
+        "move": null
+      },
+      {
+        "date": "2020-04-21",
+        "event": "2020 negative WTI price",
+        "z_score": -3.377999636437716,
+        "state": "fault",
+        "tier": "SYSTEM_ERROR",
+        "explanation": null,
+        "reason": "price_not_positive_move_undefined",
+        "model": null,
+        "failed_queries": null,
+        "headline": "The size and direction of this move cannot be computed: the price was not positive at one end of the day.",
+        "version": "11",
+        "move": null
+      },
+      {
+        "date": "2022-03-01",
+        "event": "2022 Russia invades Ukraine",
+        "z_score": 3.02886385702405,
+        "state": "explained",
+        "tier": "EXPLAINED_TENTATIVE",
+        "explanation": "+8.0% day-over-day move (z-score 3.03) on 2022-03-01. Reasons given by 7 reports from that day:\n- \"Oil price rises above $105 a barrel ahead of OPEC+ meeting\" (thecable.ng, 2022-03-01). Reported move: up 7%. Reason: OPEC and its allies adopted a production cut system to prop up prices and prevent an oversupply in the global oil market. Quote: \"OPEC and its allies adopted a production cut system to prop up prices and prevent an oversupply in the global oil market\" (source: 79bb2509b58f8742)\n- \"US and 30 allied countries to release 60m barrels of oil amid price surge\" (theguardian.com, 2022-03-01). Reported move: up, size not stated. Reason: fears about supply disruption from the Ukraine crisis and sanctions against Russia. Quote: \"fears about supply disruption from the Ukraine crisis and sanctions against Russia\" (source: af369c3c276a10d8)\n- \"Stock Futures Rise Slightly Amid Surge in Oil Prices , Ongoing Conflict in Ukraine\" (nbcsandiego.com, 2022-03-01). Reported move: up, size not stated. Reason: intensifying conflict between Russia and Ukraine. Quote: \"surge in oil prices amid the intensifying conflict between Russia and Ukraine.\" (source: 2967fbafd52ef7c7)\n- \"Petr\u00f3leo precio sube y rompe la barrera de los 100 d\u00f3lares el barril | Internacional\" (portafolio.co, 2022-03-01). Reported move: up, size not stated. Reason: cuando las sanciones por la invasi\u00f3n a Ucr. Quote: \"cuando las sanciones por la invasi\u00f3n a Ucr\" (source: fe9d1f5d9ef5125e)\n- \"\u0642\u0641\u0632\u0629 \u0644\u0623\u0633\u0639\u0627\u0631 \u0627\u0644\u0646\u0641\u0637 \u0645\u0639 \u062a\u0632\u0627\u064a\u062f \u0645\u062e\u0627\u0648\u0641 \u0627\u0644\u062d\u0631\u0628 .. \u0627\u0644\u0628\u0631\u0645\u064a\u0644 \u0641\u0648\u0642 100 \u062f\u0648\u0644\u0627\u0631 \u0645\u062c\u062f\u062f\u0627\" (al-ain.com, 2022-03-01). Reported move: up 3.1%. Reason: \u062a\u0632\u0627\u064a\u062f \u0645\u062e\u0627\u0648\u0641 \u0627\u0644\u062d\u0631\u0628. Quote: \"\u0642\u0641\u0632\u0629 \u0628\u0623\u0633\u0639\u0627\u0631 \u0627\u0644\u0646\u0641\u0637 \u0645\u0639 \u062a\u0632\u0627\u064a\u062f \u0645\u062e\u0627\u0648\u0641 \u0627\u0644\u062d\u0631\u0628.. \u0627\u0644\u0628\u0631\u0645\u064a\u0644 \u0641\u0648\u0642 100 \u062f\u0648\u0644\u0627\u0631 \u0645\u062c\u062f\u062f\u0627\" (source: 20d58cab789d4017)\n- \"Oil Futures Rise Sharply , Record Highest Settlement Since July 2014\" (finanznachrichten.de, 2022-03-01). Reported move: up 8%. Reason: escalation in the ongoing Russia-Ukraine war and a raft of sanctions. Quote: \"Crude oil prices rose sharply on Tuesday as an escalation in the ongoing Russia-Ukraine war and a raft of sanctions\" (source: 29548a383b75f8a5)\n- \"Oil prices surge over 7 % as global crude reserve release disappoints\" (financialpost.com, 2022-03-01). Reported move: up 7%. Reason: global agreement to release crude reserves failed to calm fears about supply disruptions. Quote: \"Oil prices surged over 7% on Tuesday as a global agreement to release crude reserves failed to calm fears about supply disruptions\" (source: 65895b49d9b199d3)",
+        "reason": null,
+        "model": "openai/gpt-oss-120b",
+        "failed_queries": null,
+        "headline": "Explained, but treat as tentative.",
+        "version": "11",
+        "move": 8.033851173565376
+      },
+      {
+        "date": "2022-03-09",
+        "event": "2022 Russia invades Ukraine",
+        "z_score": -4.336149652259897,
+        "state": "explained",
+        "tier": "EXPLAINED_TENTATIVE",
+        "explanation": "-12.1% day-over-day move (z-score -4.34) on 2022-03-09. Reasons given by 2 reports from that day:\n- \"Oil Prices Tumbles 15 % As Ukraine President Signals Openness to Talks\" (markets.businessinsider.com, 2022-03-09). Reported move: down 15%. Reason: Ukraine President signals openness to talks. Quote: \"Oil Prices Tumbles 15 % As Ukraine President Signals Openness to Talks\" (source: 0a88da377840da56)\n- \"Oil Falters on OPEC+ Supply and Ukraine Concession Reports\" (rigzone.com, 2022-03-09). Reported move: down 17%. Reason: UAE called on OPEC+ to boost oil output faster. Quote: \"UAE called on OPEC+ to boost oil output faster\" (source: fc8a454d49a74764)\nPointing the other way, 1 report from that day:\n- \"\u0627\u0644\u0642\u0627\u062f\u0645 \u0623\u0633\u0648\u0621 ... \u0623\u0633\u0639\u0627\u0631 \u0627\u0644\u0646\u0641\u0637 \u062a\u0648\u0627\u0635\u0644 \u0627\u0631\u062a\u0641\u0627\u0639\u0647\u0627 \u0639\u0627\u0644\u0645\u064a\u0627 \u0648\u0627\u062d\u062a\u0645\u0627\u0644 \u062a\u062e\u0637\u064a\u0647\u0627 \u0644\u0639\u062a\u0628\u0629 300 \u062f\u0648\u0644\u0627\u0631 \u0644\u0644\u0628\u0631\u0645\u064a\u0644 \u0628\u0627\u062a \u0648\u0627\u0631\u062f\u0627\" (akhbarona.com, 2022-03-09). Reported move: up 2.12%. Reason: \u0645\u0633\u062a\u0645\u0631\u0627\u0631 \u0627\u0644\u0645\u062e\u0627\u0648\u0641 \u0645\u0646 \u0634\u062d \u0645\u0639\u0631\u0648\u0636 \u0627\u0644\u062e\u0627\u0645 \u062e\u0644\u0627\u0644 \u0627\u0644\u0641\u062a\u0631\u0629 \u0627\u0644\u0642\u0631\u064a\u0628\u0629 \u0627\u0644\u0645\u0642\u0628\u0644\u0629\u060c \u0628\u0641\u0639\u0644 \u0642\u0631\u0627\u0631\u0627\u062a \u063a\u0631\u0628\u064a\u0629. Quote: \"\u0645\u0633\u062a\u0645\u0631\u0627\u0631 \u0627\u0644\u0645\u062e\u0627\u0648\u0641 \u0645\u0646 \u0634\u062d \u0645\u0639\u0631\u0648\u0636 \u0627\u0644\u062e\u0627\u0645 \u062e\u0644\u0627\u0644 \u0627\u0644\u0641\u062a\u0631\u0629 \u0627\u0644\u0642\u0631\u064a\u0628\u0629 \u0627\u0644\u0645\u0642\u0628\u0644\u0629\u060c \u0628\u0641\u0639\u0644 \u0642\u0631\u0627\u0631\u0627\u062a \u063a\u0631\u0628\u064a\u0629\" (source: 3a00b72bbf6c2185)",
+        "reason": null,
+        "model": "openai/gpt-oss-120b",
+        "failed_queries": null,
+        "headline": "Explained, but treat as tentative.",
+        "version": "11",
+        "move": -12.126111859385258
+      }
+    ],
+    "explained": 4,
+    "decided": 4,
+    "not_decided": 2,
+    "faults": 2,
+    "events_too_old": [
+      "2014 OPEC no-cut decision"
+    ],
+    "placebo": {
+      "run": true,
+      "n": 12,
+      "explained": 2,
+      "faults": 0,
+      "waiting": [],
+      "pipeline_version": "11",
+      "seed": 7,
+      "false_explanations": [
+        {
+          "date": "2019-11-14",
+          "explanation": "+2.0% day-over-day move (z-score 2.35) on 2019-11-14. Reasons given by 4 reports from that day:\n- \"Oil up 1 % on U . S . crude stocks fall , OPEC comments on U . S . shale growth\" (lfpress.com, 2019-11-14). Reported move: up 1%. Reason: U.S. crude stocks fall. Quote: \"Oil up 1 % on U . S . crude stocks fall , OPEC comments on U . S . shale growth\" (source: 8afff5b56e9e3dc6)\n- \"UPDATE 4 - Oil up 1 "
+        },
+        {
+          "date": "2024-12-02",
+          "explanation": "+5.1% day-over-day move (z-score 2.46) on 2024-12-02. Reasons given by 2 reports from that day:\n- \"Oil prices rise on China demand optimism ; markets eye OPEC meeting\" (invezz.com, 2024-12-02). Reported move: up, size not stated. Reason: robust manufacturing in China and rising geopolitical tensions. Quote: \"Oil prices rose sharply on robust manufacturing in China and rising geopolitical tensions."
+        }
+      ]
+    }
+  },
+  "wheat": {
+    "display_name": "Wheat (Chicago SRW)",
+    "documented": [
+      {
+        "date": "2022-02-25",
+        "event": "2022 Russia invades Ukraine",
+        "z_score": -4.448984016095473,
+        "state": "refused",
+        "tier": "REFUSED_CONFLICTING",
+        "explanation": null,
+        "reason": "blind_evidence: no_report_gives_an_event_as_the_reason_for_a_move_of_this_size",
+        "model": "openai/gpt-oss-120b",
+        "failed_queries": null,
+        "headline": "The most recent evidence points the other way.",
+        "version": "11",
+        "move": -8.96328293736501
+      },
+      {
+        "date": "2022-03-03",
+        "event": "2022 Russia invades Ukraine",
+        "z_score": 7.657352633316754,
+        "state": "explained",
+        "tier": "EXPLAINED_TENTATIVE",
+        "explanation": "+21.8% day-over-day move (z-score 7.66), on top of +65.2% over the last 10 trading days on 2022-03-03. Reasons given by 3 reports from that day:\n- \"Russia - Ukraine war puts wheat on track for biggest weekly price surge since at least 1959\" (marketwatch.com, 2022-03-03). Reported move: up, size not stated. Reason: Russia-Ukraine war. Quote: \"Russia - Ukraine war puts wheat on track for biggest weekly price surge since at least 1959\" (source: d3eb950806eaa977)\n- \"Stock Market Today : Futures Flat As Oil Hits 14 - Year High on Ukraine\" (markets.businessinsider.com, 2022-03-03). Reported move: up, size not stated. Reason: the result of the war. Quote: \"Commodities prices, including wheat and metals, have surged as the result of the war.\" (source: c2f26612e3fb851e)\n- \"Russia - Ukraine conflict highlights wheat supply vulnerability\" (gulfnews.com, 2022-03-03). Reported move: up, size not stated. Reason: conflict highlights wheat supply vulnerability. Quote: \"U.S. wheat futures rose to a 14-year high on Thursday\" (source: ced55da0752c1682)",
+        "reason": null,
+        "model": "openai/gpt-oss-120b",
+        "failed_queries": null,
+        "headline": "Explained, but treat as tentative.",
+        "version": "11",
+        "move": 21.77609825224374
+      },
+      {
+        "date": "2023-07-19",
+        "event": "2023 Black Sea grain deal collapse",
+        "z_score": 3.611239763718693,
+        "state": "explained",
+        "tier": "EXPLAINED_TENTATIVE",
+        "explanation": "+8.5% day-over-day move (z-score 3.61) on 2023-07-19. Reasons given by 7 reports from that day:\n- \"Wheat Futures Rise 9 % as Russia Threatens Ships Headed to Ukraine\" (bloomberg.com, 2023-07-19). Reported move: up 9%. Reason: Russia threatens ships headed to Ukraine. Quote: \"as Russia Threatens Ships Headed to Ukraine\" (source: db535663add8580c)\n- \"Russias Warning to Black Sea Bound Vessels Ignites Rally in Wheat Futures\" (foodmarket.com, 2023-07-19). Reported move: up, size not stated. Reason: Russia's warning to Black Sea bound vessels. Quote: \"Russia's Warning to Black Sea Bound Vessels\" (source: d7f3697e2b5fc0c6)\n- \"Wheat prices soar as Russia - Ukraine tensions flare\" (localnews8.com, 2023-07-19). Reported move: up 9%. Reason: Russia\u2019s surprise decision to pull out of a crucial deal. Quote: \"Russia\u2019s surprise decision to pull out of a crucial deal\" (source: ca7dcb6dc15b4028)\n- \"Wheat Prices Soar As Russia Considers Ships Heading To Ukraine As Carriers Of Military Cargo\" (zerohedge.com, 2023-07-19). Reported move: up, size not stated. Reason: Russia considers ships heading to Ukraine as carriers of military cargo. Quote: \"Russia Considers Ships Heading To Ukraine As Carriers Of Military Cargo\" (source: 8b01e3a563b47f26)\n- \"Wheat Prices Spike as Russia Issues Warning to Ships\" (gcaptain.com, 2023-07-19). Reported move: up 9%. Reason: Russia threatened ships sailing to Ukrainian ports. Quote: \"as Russia threatened ships sailing to Ukrainian ports\" (source: b08dd1319eb3a707)\n- \"Wheat Prices Skyrocket As Russia Attacks Key Grain Hubs\" (markets.businessinsider.com, 2023-07-19). Reported move: up 8%. Reason: Russia's attack in the port of Odesa and decision to back out of trade agreement. Quote: \"Russia's attack in the port of Odesa and Moscow's decision to back out of a key trade agreement\" (source: 597e3e3a050d5683)\n- \"Wheat up 50\u00a2 as tensions in Black Sea region escalate | Wednesday , July 19 , 2023\" (agriculture.com, 2023-07-19). Reported move: up, size not stated. Reason: tensions in Black Sea region escalate. Quote: \"tensions in Black Sea region escalate\" (source: fae4d2e16988afe1)",
+        "reason": null,
+        "model": "qwen/qwen3.8-27b",
+        "failed_queries": null,
+        "headline": "Explained, but treat as tentative.",
+        "version": "11",
+        "move": 8.497950055907566
+      },
+      {
+        "date": "2023-07-24",
+        "event": "2023 Black Sea grain deal collapse",
+        "z_score": 3.297008733601731,
+        "state": "explained",
+        "tier": "EXPLAINED_STRONG",
+        "explanation": "+8.6% day-over-day move (z-score 3.30), on top of +19.1% over the last 10 trading days on 2023-07-24. Reasons given by 2 reports from that day:\n- \"Wheat prices surge further as Russia destroys Ukraine last remaining export route\" (moneycontrol.com, 2023-07-24). Reported move: up, size not stated. Reason: Russia destroys Ukraine last remaining export route. Quote: \"Wheat prices surge further as Russia destroys Ukraine last remaining export route\" (source: 804407dacc2e1f87)\n- \"Wheat soars daily limit as Russia attacks Ukrainian grain ports\" (marketscreener.com, 2023-07-24). Reported move: up, size not stated. Reason: Russia attacks Ukrainian grain ports. Quote: \"Wheat soars daily limit as Russia attacks Ukrainian grain ports\" (source: 2b035fd8573a5c19)",
+        "reason": null,
+        "model": "openai/gpt-oss-120b",
+        "failed_queries": null,
+        "headline": "Explained from recent, quoted evidence.",
+        "version": "11",
+        "move": 8.602150537634408
+      }
+    ],
+    "explained": 3,
+    "decided": 4,
+    "not_decided": 0,
+    "faults": 0,
+    "events_too_old": [
+      "2010 Russia export ban",
+      "2012 US drought"
+    ],
+    "placebo": {
+      "run": true,
+      "n": 2,
+      "explained": 0,
+      "faults": 0,
+      "waiting": [
+        "2017-08-29",
+        "2018-10-29",
+        "2019-11-06",
+        "2020-11-16",
+        "2021-08-24",
+        "2022-04-04",
+        "2023-01-19",
+        "2024-01-10",
+        "2025-12-01",
+        "2026-01-13"
+      ],
+      "pipeline_version": "11",
+      "seed": 7,
+      "false_explanations": []
+    }
+  },
   "gold": {
     "display_name": "Gold (COMEX)",
     "documented": [
@@ -140,6 +345,121 @@
         {
           "date": "2017-02-07",
           "explanation": "+2.9% day-over-day move (z-score 2.32) on 2017-02-07. Reason given by 1 report from that day:\n- \"Gold prices climb Rs200 on global cues , jewellers buying\" (livemint.com, 2017-02-07). Reported move: up 1.29%. Reason: positive global cues and persistent buying by local jewellers. Quote: \"driven by positive global cues and persistent buying by local jewellers.\" (source: 7214d973ab1dfaf8)"
+        }
+      ]
+    }
+  },
+  "silver": {
+    "display_name": "Silver (COMEX)",
+    "documented": [
+      {
+        "date": "2020-03-13",
+        "event": "2020 pandemic dash for cash",
+        "z_score": -5.854603906661138,
+        "state": "refused",
+        "tier": "REFUSED_WEAK_EVIDENCE",
+        "explanation": null,
+        "reason": "blind_evidence: no_report_gives_an_event_as_the_reason_for_a_move_of_this_size",
+        "model": "openai/gpt-oss-120b",
+        "failed_queries": null,
+        "headline": "Recent reports point this way, but none fits a move of this size.",
+        "version": "11",
+        "move": -9.429233757283383
+      },
+      {
+        "date": "2020-03-16",
+        "event": "2020 pandemic dash for cash",
+        "z_score": -5.938967650280524,
+        "state": "explained",
+        "tier": "EXPLAINED_TENTATIVE",
+        "explanation": "-11.6% day-over-day move (z-score -5.94), on top of -23.4% over the last 10 trading days on 2020-03-16. Reason given by 1 report from that day:\n- \"Silver Price : biggest drop in silver prices in a day know what is the rate now\" (naidunia.com, 2020-03-16). Reported move: down, size not stated. Reason: \u0915\u094b\u0930\u094b\u0928\u093e \u0935\u093e\u0907\u0930\u0938 \u0915\u093e \u0917\u094d\u0932\u094b\u092c\u0932 \u092a\u094d\u0930\u092d\u093e\u0935. Quote: \"\u0915\u094b\u0930\u094b\u0928\u093e \u0935\u093e\u0907\u0930\u0938 \u0915\u093e \u0917\u094d\u0932\u094b\u092c\u0932 \u092a\u094d\u0930\u092d\u093e\u0935\" (source: 90ffdcb3866ab436)",
+        "reason": null,
+        "model": "openai/gpt-oss-120b",
+        "failed_queries": null,
+        "headline": "Explained, but treat as tentative.",
+        "version": "11",
+        "move": -11.649142224681787
+      },
+      {
+        "date": "2021-02-01",
+        "event": "2021 retail silver squeeze",
+        "z_score": 3.6267634209055393,
+        "state": "explained",
+        "tier": "EXPLAINED_TENTATIVE",
+        "explanation": "+9.3% day-over-day move (z-score 3.63), on top of +18.4% over the last 10 trading days on 2021-02-01. Reasons given by 8 reports from that day:\n- \"Gold Futures Settle Modestly Higher ; Silver Sparkles\" (finanznachrichten.de, 2021-02-01). Reported move: up 9.3%. Reason: a report on Reddit last week about a short squeeze on the precious and industrial metal. Quote: \"Silver prices rose sharply on frenzied buying, buoyed by a report on Reddit last week about a short squeeze on the precious and industrial metal.\" (source: 15715973b2f828ed)\n- \"Silver ETFs Surge as Reddit Traders Target Silver Futures\" (etftrends.com, 2021-02-01). Reported move: up 8.2%. Reason: a post on Reddit implied that a short squeeze on the precious and industrial metal is in play. Quote: \"a buying riot attributed to a post on Reddit implied that a short squeeze on the precious and industrial metal is in play.\" (source: 1221b75d75a35779)\n- \"Silver futures rise further by 10 . 5pc\" (thestandard.com.hk, 2021-02-01). Reported move: up 10.5%. Reason: Reddit-fueled boom in highly shorted stocks appears to be spilling over into the metals market. Quote: \"Reddit-fueled boom in highly shorted stocks appears to be spilling over into the metals market.\" (source: 53a8cd760f1a257b)\n- \"Dow Futures Rebound , Silver Surges To Seven - Year High As Reddit Retail Army Targets Metals\" (msn.com, 2021-02-01). Reported move: up, size not stated. Reason: Reddit Retail Army Targets Metals. Quote: \"Silver Surges To Seven - Year High As Reddit Retail Army Targets Metals\" (source: 2a45855b497ab3fe)\n- \"Silver Price Spikes to $30 as WallStreetBets Pours a Record 1 , 000 Tonnes into SLV\" (bullionvault.com, 2021-02-01). Reported move: up, size not stated. Reason: the call-to-arms on Reddit. Quote: \"after \"the call-to-arms\" on Reddit brought record\" (source: 2c97149690ccef30)\n- \"Silver price soars to eight - year high on Reddit frenzy\" (mining.com, 2021-02-01). Reported move: up 13%. Reason: Reddit frenzy. Quote: \"Silver price soars to eight - year high on Reddit frenzy\" (source: 724312accf1cf959)\n- \"Reddit investors go after silver , prompting massive price jump\" (9news.com.au, 2021-02-01). Reported move: up 8.5%. Reason: Reddit investors go after silver. Quote: \"Reddit investors go after silver , prompting massive price jump\" (source: 07c5e35420682cc0)\n- \"Silver Is The New GameStop : Price Posted by Online Movement\" (voanews.com, 2021-02-01). Reported move: up 12%. Reason: online trading movement. Quote: \"Silver futures jumped almost 12% on Monday to over $30 per ounce\" (source: d7573badc5f28b60)",
+        "reason": null,
+        "model": "openai/gpt-oss-120b",
+        "failed_queries": null,
+        "headline": "Explained, but treat as tentative.",
+        "version": "11",
+        "move": 9.286245353159856
+      },
+      {
+        "date": "2021-02-02",
+        "event": "2021 retail silver squeeze",
+        "z_score": -3.9328039381678734,
+        "state": "explained",
+        "tier": "EXPLAINED_TENTATIVE",
+        "explanation": "-10.3% day-over-day move (z-score -3.93) on 2021-02-02. Reason given by 1 report from that day:\n- \"\u0631\u0641\u0639 \u0647\u0648\u0627\u0645\u0634 \u0627\u0644\u062a\u062f\u0627\u0648\u0644 \u064a\u0642\u0644\u0635 \u0641\u0642\u0627\u0639\u0629 \u0627\u0644\u0641\u0636\u0629 \u0648\u064a\u062a\u0631\u0627\u062c\u0639 \u0628\u0627\u0644\u0623\u0633\u0639\u0627\u0631 5 %\" (aleqt.com, 2021-02-02). Reported move: down 5%. Reason: \u0628\u0639\u062f \u0631\u0641\u0639 \u0628\u0648\u0631\u0635\u0629 \u0634\u064a\u0643\u0627\u063a\u0648 \u0627\u0644\u062a\u062c\u0627\u0631\u064a\u0629 \u0644\u0644\u0647\u0627\u0645\u0634. Quote: \"\u0628\u0639\u062f \u0631\u0641\u0639 \u0628\u0648\u0631\u0635\u0629 \u0634\u064a\u0643\u0627\u063a\u0648 \u0627\u0644\u062a\u062c\u0627\u0631\u064a\u0629 \u0644\u0644\u0647\u0627\u0645\u0634\" (source: d44427ecd280a911)",
+        "reason": null,
+        "model": "openai/gpt-oss-120b",
+        "failed_queries": null,
+        "headline": "Explained, but treat as tentative.",
+        "version": "11",
+        "move": -10.252398122321244
+      },
+      {
+        "date": "2026-01-26",
+        "event": "2026 January metals crash",
+        "z_score": 3.3197590623276114,
+        "state": "refused",
+        "tier": "REFUSED_WEAK_EVIDENCE",
+        "explanation": null,
+        "reason": "blind_evidence: no_recent_document_gives_a_reason_for_a_price_move",
+        "model": "openai/gpt-oss-120b",
+        "failed_queries": null,
+        "headline": "No recent document gives a reason for a move in this direction.",
+        "version": "11",
+        "move": 14.02526628684667
+      },
+      {
+        "date": "2026-01-30",
+        "event": "2026 January metals crash",
+        "z_score": -7.554201636339928,
+        "state": "refused",
+        "tier": "REFUSED_WEAK_EVIDENCE",
+        "explanation": null,
+        "reason": "blind_evidence: no_report_gives_an_event_as_the_reason_for_a_move_of_this_size",
+        "model": "qwen/qwen3.8-27b",
+        "failed_queries": null,
+        "headline": "Recent reports point this way, but none fits a move of this size.",
+        "version": "11",
+        "move": -31.346843568315542
+      }
+    ],
+    "explained": 3,
+    "decided": 6,
+    "not_decided": 0,
+    "faults": 0,
+    "events_too_old": [
+      "2011 May margin-hike collapse",
+      "2011 September plunge",
+      "2013 April metals crash"
+    ],
+    "placebo": {
+      "run": true,
+      "n": 11,
+      "explained": 1,
+      "faults": 0,
+      "waiting": [
+        "2018-03-22"
+      ],
+      "pipeline_version": "11",
+      "seed": 7,
+      "false_explanations": [
+        {
+          "date": "2026-04-28",
+          "explanation": "-3.7% day-over-day move (z-score -2.26) on 2026-04-28. Reasons given by 2 reports from that day:\n- \"\u0627\u0644\u0630\u0647\u0628 \u064a\u0646\u062e\u0641\u0636 2 . 1 % \u0648\u0627\u0644\u0641\u0636\u0629 3 . 3 %\" (albayan.ae, 2026-04-28). Reported move: down 3.3%. Reason: inflation fears and US-Iran tensions. Quote: \"\u0645\u0639 \u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u0627\u0644\u0645\u062e\u0627\u0648\u0641 \u0628\u0634\u0623\u0646 \u0627\u0644\u062a\u0636\u062e\u0645 \u0628\u0639\u062f \u0623\u0646 \u0628\u062f\u0627 \u0627\u0644\u0631\u0626\u064a\u0633 \u0627\u0644\u0623\u0645\u0631\u064a\u0643\u064a \u062f\u0648\u0646\u0627\u0644\u062f \u062a\u0631\u0627\u0645\u0628 \u063a\u064a\u0631 \u0631\u0627\u0636 \u0639\u0646 \u0623\u062d\u062f\u062b \u0627\u0642\u062a\u0631\u0627\u062d \u062a\u0642\u062f\u0645\u0647 \u0625\u064a\u0631\u0627\u0646\" (source: 8f39768c49f67eeb)\n- \"Gold Prices Drop Amid"
         }
       ]
     }
